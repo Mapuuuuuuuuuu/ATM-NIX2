@@ -1,0 +1,13 @@
+name = "Step Crafter"
+filename = "stepcrafter-neoforge-1.21.1-0.1.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ca7c8c6e5cd9a468e5a869dd404aae96a1568fd5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9875221
+project-id = 1398054
