@@ -1,0 +1,13 @@
+name = "Neo Vitae"
+filename = "neovitae-1.21.1-1.1.60.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8a6baf3485d776687a1da69bd4b9a95908dbb67c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10431878
+project-id = 1404763
