@@ -1,0 +1,13 @@
+name = "Mama's Herbs and Harvest"
+filename = "herbsandharvest-1.21.1-30.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e8a800b0065c3a2bc203b85cb56f1ddc25a1afbd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10290448
+project-id = 1130473

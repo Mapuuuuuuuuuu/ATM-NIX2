@@ -1,0 +1,13 @@
+name = "Item Collectors"
+filename = "itemcollectors-1.1.13-neoforge-mc1.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ead128be1201f8b415b6f5a77a9a1ad5ff156b92"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10418109
+project-id = 395620

@@ -1,0 +1,13 @@
+name = "Mama's Merrymaking - A Minecraft Christmas and Winter Holiday Mod"
+filename = "merrymaking-1.21.1-20.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "89d804fb743f99b711ab91e5e649ee5d408a898a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10285725
+project-id = 430867
